@@ -1,6 +1,6 @@
 # NAME: ProxyMini
 # TYPE: DOMAIN-SUFFIX
-# COUNT: 472
+# COUNT: 471
 
 DOMAIN-SUFFIX,1.201.0.0/24
 DOMAIN-SUFFIX,103.2.28.0/24
@@ -388,7 +388,6 @@ DOMAIN-SUFFIX,steamcommunity.com
 DOMAIN-SUFFIX,steamgames.com
 DOMAIN-SUFFIX,steampipe.akamaized.net
 DOMAIN-SUFFIX,steampowered.com
-DOMAIN-SUFFIX,steamserver.net
 DOMAIN-SUFFIX,steamstat.us
 DOMAIN-SUFFIX,steamstatic.com
 DOMAIN-SUFFIX,steamstore-a.akamaihd.net

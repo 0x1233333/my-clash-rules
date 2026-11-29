@@ -1,6 +1,6 @@
 # NAME: Media
 # TYPE: DOMAIN-SUFFIX
-# COUNT: 512
+# COUNT: 513
 
 DOMAIN-SUFFIX,-spotify-
 DOMAIN-SUFFIX,103.87.204.0/22
@@ -436,6 +436,7 @@ DOMAIN-SUFFIX,shops-disney.com
 DOMAIN-SUFFIX,skyking.com.tw
 DOMAIN-SUFFIX,sndcdn.com
 DOMAIN-SUFFIX,sorcerersarena.com
+DOMAIN-SUFFIX,soundcloud.cloud
 DOMAIN-SUFFIX,soundcloud.com
 DOMAIN-SUFFIX,spaindisney.com
 DOMAIN-SUFFIX,spoti.fi
