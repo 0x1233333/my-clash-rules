@@ -1,6 +1,6 @@
 # NAME: ProxyLite
 # TYPE: DOMAIN-SUFFIX
-# COUNT: 27826
+# COUNT: 27823
 
 DOMAIN-SUFFIX,+.000webhost.com
 DOMAIN-SUFFIX,+.01.org
@@ -1348,6 +1348,7 @@ DOMAIN-SUFFIX,+.alibabacloud.com.hk
 DOMAIN-SUFFIX,+.alibabacloud.com.my
 DOMAIN-SUFFIX,+.alibabacloud.com.sg
 DOMAIN-SUFFIX,+.alibabacloud.com.tw
+DOMAIN-SUFFIX,+.alibabacloudsso.com
 DOMAIN-SUFFIX,+.alicloud.com
 DOMAIN-SUFFIX,+.alienware.ae
 DOMAIN-SUFFIX,+.alienware.at
@@ -26690,7 +26691,6 @@ DOMAIN-SUFFIX,apl-hamivideo.cdn.hinet.net
 DOMAIN-SUFFIX,app-measurement.com
 DOMAIN-SUFFIX,app-measurement.net
 DOMAIN-SUFFIX,apple-tv-plus-press.apple.com
-DOMAIN-SUFFIX,apple.com.akadns.net
 DOMAIN-SUFFIX,appledaily
 DOMAIN-SUFFIX,appleworldwidedeveloper.hb-api.omtrdc.net
 DOMAIN-SUFFIX,appleworldwidedeveloper.sc.omtrdc.net
@@ -26806,7 +26806,6 @@ DOMAIN-SUFFIX,cn-geo1.uber.com
 DOMAIN-SUFFIX,cn-phx2.cfe.uber.com
 DOMAIN-SUFFIX,comodoca.com
 DOMAIN-SUFFIX,compose-spec.io
-DOMAIN-SUFFIX,configuration-lb.ls-apple.com.akadns.net
 DOMAIN-SUFFIX,console.groq.com
 DOMAIN-SUFFIX,copilot-proxy.githubusercontent.com
 DOMAIN-SUFFIX,copilot-telemetry-service.githubusercontent.com
@@ -27332,7 +27331,6 @@ DOMAIN-SUFFIX,psg-int-eastus.cloudapp.net
 DOMAIN-SUFFIX,pubg1.battleye.com
 DOMAIN-SUFFIX,public-us-pingsx.api.clonoth.com
 DOMAIN-SUFFIX,publicca.googleapis.com
-DOMAIN-SUFFIX,push-apple.com.akadns.net
 DOMAIN-SUFFIX,pvr-hamivideo.cdn.hinet.net
 DOMAIN-SUFFIX,pximg.net
 DOMAIN-SUFFIX,q676790b.pmhcjk.com
@@ -27801,7 +27799,6 @@ DOMAIN-SUFFIX,wwis-dubc1-vip96.adobe.com
 DOMAIN-SUFFIX,wwis-dubc1-vip97.adobe.com
 DOMAIN-SUFFIX,wwis-dubc1-vip98.adobe.com
 DOMAIN-SUFFIX,wwis-dubc1-vip99.adobe.com
-DOMAIN-SUFFIX,www-cdn.icloud.com.akadns.net
 DOMAIN-SUFFIX,www.microsoft.com
 DOMAIN-SUFFIX,www.quora.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,x.ai
