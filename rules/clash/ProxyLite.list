@@ -1,6 +1,6 @@
 # NAME: ProxyLite
 # TYPE: DOMAIN-SUFFIX
-# COUNT: 27837
+# COUNT: 27836
 
 DOMAIN-SUFFIX,+.000webhost.com
 DOMAIN-SUFFIX,+.01.org
@@ -17071,7 +17071,6 @@ DOMAIN-SUFFIX,+.ntp.se
 DOMAIN-SUFFIX,+.ntp.t.ring.gr.jp
 DOMAIN-SUFFIX,+.ntp.tohoku.ac.jp
 DOMAIN-SUFFIX,+.ntp.tut.ac.jp
-DOMAIN-SUFFIX,+.ntp.ufe.cz
 DOMAIN-SUFFIX,+.ntp0.ring.gr.jp
 DOMAIN-SUFFIX,+.ntp1.jst.mfeed.ad.jp
 DOMAIN-SUFFIX,+.ntp1.plala.or.jp
@@ -19287,6 +19286,8 @@ DOMAIN-SUFFIX,+.qwant.com
 DOMAIN-SUFFIX,+.qwant.de
 DOMAIN-SUFFIX,+.qwant.fr
 DOMAIN-SUFFIX,+.qwant.it
+DOMAIN-SUFFIX,+.qwen.ai
+DOMAIN-SUFFIX,+.qwenlm.ai
 DOMAIN-SUFFIX,+.qysg.cc
 DOMAIN-SUFFIX,+.qysg7.buzz
 DOMAIN-SUFFIX,+.qysg8.buzz
@@ -22500,7 +22501,6 @@ DOMAIN-SUFFIX,+.timdir.com
 DOMAIN-SUFFIX,+.time-messenger.ru
 DOMAIN-SUFFIX,+.time.com
 DOMAIN-SUFFIX,+.time.gov
-DOMAIN-SUFFIX,+.time.nrc.ca
 DOMAIN-SUFFIX,+.timefxapp.com
 DOMAIN-SUFFIX,+.timelinestoryteller.com
 DOMAIN-SUFFIX,+.timerbank.ru
@@ -27230,12 +27230,9 @@ DOMAIN-SUFFIX,ntdofifreemobile-tgc.cdn.hinet.net
 DOMAIN-SUFFIX,ntdofifreepc-tgc.cdn.hinet.net
 DOMAIN-SUFFIX,ntdofifreetv-tgc.cdn.hinet.net
 DOMAIN-SUFFIX,ntdofifreevcpc-tgc.cdn.hinet.net
-DOMAIN-SUFFIX,ntp-b.nist.gov
-DOMAIN-SUFFIX,ntp-c.colorado.edu
-DOMAIN-SUFFIX,ntp-d.nist.gov
-DOMAIN-SUFFIX,ntp-wwv.nist.gov
 DOMAIN-SUFFIX,ntp.time.nl
 DOMAIN-SUFFIX,ntp.ubuntu.com
+DOMAIN-SUFFIX,ntp.ufe.cz
 DOMAIN-SUFFIX,ntp0.ntp-servers.net
 DOMAIN-SUFFIX,ntp1.ntp-servers.net
 DOMAIN-SUFFIX,ntp1.time.nl
@@ -27509,6 +27506,7 @@ DOMAIN-SUFFIX,staticflickr.com
 DOMAIN-SUFFIX,statics-marketingsites-eas-ms-com.akamaized.net
 DOMAIN-SUFFIX,statics-marketingsites-eus-ms-com.akamaized.net
 DOMAIN-SUFFIX,statics-marketingsites-wcus-ms-com.akamaized.net
+DOMAIN-SUFFIX,stdtime.gov.hk
 DOMAIN-SUFFIX,steam-chat.com
 DOMAIN-SUFFIX,steambroadcast.akamaized.net
 DOMAIN-SUFFIX,steamcdn-a.akamaihd.net
@@ -27584,11 +27582,16 @@ DOMAIN-SUFFIX,time-e-wwv.nist.gov
 DOMAIN-SUFFIX,time.apple.com
 DOMAIN-SUFFIX,time.asia.apple.com
 DOMAIN-SUFFIX,time.aws.com
+DOMAIN-SUFFIX,time.chu.nrc.ca
 DOMAIN-SUFFIX,time.cloudflare.com
 DOMAIN-SUFFIX,time.euro.apple.com
 DOMAIN-SUFFIX,time.facebook.com
 DOMAIN-SUFFIX,time.google.com
+DOMAIN-SUFFIX,time.hko.hk
 DOMAIN-SUFFIX,time.nist.gov
+DOMAIN-SUFFIX,time.nrc.ca
+DOMAIN-SUFFIX,time.smg.gov.mo
+DOMAIN-SUFFIX,time.ufe.cz
 DOMAIN-SUFFIX,time.windows.com
 DOMAIN-SUFFIX,time1.facebook.com
 DOMAIN-SUFFIX,time1.google.com
@@ -27656,11 +27659,7 @@ DOMAIN-SUFFIX,uk-live
 DOMAIN-SUFFIX,ulrichsweb.serialssolutions.com
 DOMAIN-SUFFIX,underlords.com
 DOMAIN-SUFFIX,unsplash.com
-DOMAIN-SUFFIX,ut1-time.colorado.edu
 DOMAIN-SUFFIX,ut1-wwv.nist.gov
-DOMAIN-SUFFIX,utcnist.colorado.edu
-DOMAIN-SUFFIX,utcnist2.colorado.edu
-DOMAIN-SUFFIX,utcnist3.colorado.edu
 DOMAIN-SUFFIX,uts-api.itunes.apple.com
 DOMAIN-SUFFIX,v2ex.com
 DOMAIN-SUFFIX,valvesoftware.com
