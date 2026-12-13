@@ -1,6 +1,6 @@
 # NAME: ProxyLite
 # TYPE: DOMAIN-SUFFIX
-# COUNT: 27837
+# COUNT: 27844
 
 DOMAIN-SUFFIX,+.000webhost.com
 DOMAIN-SUFFIX,+.01.org
@@ -19288,6 +19288,7 @@ DOMAIN-SUFFIX,+.qwant.de
 DOMAIN-SUFFIX,+.qwant.fr
 DOMAIN-SUFFIX,+.qwant.it
 DOMAIN-SUFFIX,+.qwen.ai
+DOMAIN-SUFFIX,+.qwen.com
 DOMAIN-SUFFIX,+.qwenlm.ai
 DOMAIN-SUFFIX,+.qysg.cc
 DOMAIN-SUFFIX,+.qysg7.buzz
@@ -26662,8 +26663,12 @@ DOMAIN-SUFFIX,agb9r0ad.qllfkl.com
 DOMAIN-SUFFIX,ahcdn.com
 DOMAIN-SUFFIX,ai.azure.com
 DOMAIN-SUFFIX,ai.google.dev
+DOMAIN-SUFFIX,aicode.clients.google.com
+DOMAIN-SUFFIX,aicode.clients6.google.com
 DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN-SUFFIX,alkalicore-pa.clients.google.com
 DOMAIN-SUFFIX,alkalicore-pa.clients6.google.com
+DOMAIN-SUFFIX,alkalimakersuite-pa.clients.google.com
 DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,alt1-mtalk.google.com
 DOMAIN-SUFFIX,alt2-mtalk.google.com
@@ -26688,6 +26693,7 @@ DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,antigravity
 DOMAIN-SUFFIX,antigravity-pa.googleapis.com
 DOMAIN-SUFFIX,antigravity.googleapis.com
+DOMAIN-SUFFIX,antigravity.static.usercontent.goog
 DOMAIN-SUFFIX,aod-pod-uk-live.akamaized.net
 DOMAIN-SUFFIX,aolcdn.com
 DOMAIN-SUFFIX,apache.org
@@ -27693,6 +27699,7 @@ DOMAIN-SUFFIX,vscode.blob.core.windows.net
 DOMAIN-SUFFIX,vscode.search.windows.net
 DOMAIN-SUFFIX,vsmarketplacebadge.apphb.com
 DOMAIN-SUFFIX,wb-agora-hydra-file-storage-k1.s3.amazonaws.com
+DOMAIN-SUFFIX,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN-SUFFIX,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,weblive-hamivideo.cdn.hinet.net
 DOMAIN-SUFFIX,weblivea-hamivideo.cdn.hinet.net
