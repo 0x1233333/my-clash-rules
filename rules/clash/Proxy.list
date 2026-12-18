@@ -1,6 +1,6 @@
 # NAME: Proxy
 # TYPE: DOMAIN-SUFFIX
-# COUNT: 40736
+# COUNT: 40739
 
 DOMAIN-SUFFIX,+.000webhost.com
 DOMAIN-SUFFIX,+.0rz.tw
@@ -1334,6 +1334,7 @@ DOMAIN-SUFFIX,+.eevpn.com
 DOMAIN-SUFFIX,+.efksoft.com
 DOMAIN-SUFFIX,+.efukt.com
 DOMAIN-SUFFIX,+.eg
+DOMAIN-SUFFIX,+.ehgt.org
 DOMAIN-SUFFIX,+.eic-av.com
 DOMAIN-SUFFIX,+.eireinikotaerukai.com
 DOMAIN-SUFFIX,+.eksisozluk.com
@@ -2480,6 +2481,7 @@ DOMAIN-SUFFIX,+.itch.io
 DOMAIN-SUFFIX,+.itemfix.com
 DOMAIN-SUFFIX,+.itiger.com
 DOMAIN-SUFFIX,+.itigerup.com
+DOMAIN-SUFFIX,+.itsacg.com
 DOMAIN-SUFFIX,+.itshidden.com
 DOMAIN-SUFFIX,+.itv
 DOMAIN-SUFFIX,+.itweet.net
@@ -3187,6 +3189,7 @@ DOMAIN-SUFFIX,+.nfscofficial.com
 DOMAIN-SUFFIX,+.nftstorage.link
 DOMAIN-SUFFIX,+.ng
 DOMAIN-SUFFIX,+.nga.mil
+DOMAIN-SUFFIX,+.nhentai.com
 DOMAIN-SUFFIX,+.nhentai.net
 DOMAIN-SUFFIX,+.nhk
 DOMAIN-SUFFIX,+.ni
