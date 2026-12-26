@@ -1,6 +1,6 @@
 # NAME: Direct
 # TYPE: DOMAIN-SUFFIX
-# COUNT: 343
+# COUNT: 340
 
 DOMAIN-SUFFIX,+.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
 DOMAIN-SUFFIX,+.10.in-addr.arpa
@@ -294,7 +294,6 @@ DOMAIN-SUFFIX,localhost.ptlogin2.qq.com
 DOMAIN-SUFFIX,localhost.sec.qq.com
 DOMAIN-SUFFIX,localhost.weixin.qq.com
 DOMAIN-SUFFIX,localhost.work.weixin.qq.com
-DOMAIN-SUFFIX,miwifi.com
 DOMAIN-SUFFIX,mtalk.google.com
 DOMAIN-SUFFIX,my.router
 DOMAIN-SUFFIX,oasisauth.h3c.com
@@ -338,8 +337,6 @@ DOMAIN-SUFFIX,wifi.cmcc
 DOMAIN-SUFFIX,wmsjsteam.com
 DOMAIN-SUFFIX,www-googletagmanager.l.google.com
 DOMAIN-SUFFIX,www.asusrouter.com
-DOMAIN-SUFFIX,www.miwifi.com
-DOMAIN-SUFFIX,www.routerlogin.com
 DOMAIN-SUFFIX,xlliveud
 DOMAIN-SUFFIX,xunlei
 DOMAIN-SUFFIX,xz.pphimalayanrt.com
